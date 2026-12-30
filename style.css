@@ -104,3 +104,26 @@ nav#nav a:hover,nav#nav a[aria-current=page]{color:#fff;border-color:var(--uf-or
 .mentorship p:last-child{margin-bottom:0}
 .research-index .methods-shortcut{border-left:1px solid var(--line);padding-left:20px}
 @media(max-width:600px){.research-index .methods-shortcut{border-left:0;padding-left:0;margin-top:4px}.faq-item summary{font-size:.94rem}.faq-answer{padding-right:12px}}
+
+
+/* V5.8: numbered Join Us sections, quick links, nested native FAQ groups. */
+.join-index{max-width:900px;display:flex;flex-wrap:wrap;gap:10px 24px;padding-block:0 21px;border-bottom:1px solid var(--line)}
+.join-index a{font-size:.91rem;font-weight:700;text-decoration:none;line-height:1.6}
+.join-index a:hover{text-decoration:underline}
+.join-prose section{padding-block:35px 37px}
+.join-prose section:first-child{padding-top:35px}
+.join-prose section:last-child{padding-bottom:0}
+.join-prose section>h2{display:flex;align-items:baseline;gap:11px;font-size:clamp(1.65rem,3vw,2.05rem);line-height:1.25;margin:0 0 19px}
+.join-section-num{color:var(--uf-blue);font-weight:600;font-size:1.05em;flex-shrink:0}
+.faq-collection{margin-top:27px;border-block:1px solid var(--line)}
+.faq-group-toggle{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;font-weight:700;color:var(--uf-blue);padding:15px 0;min-height:50px;line-height:1.45}
+.faq-group-toggle::-webkit-details-marker{display:none}
+.faq-group-toggle small{font-size:.76rem;font-weight:500;color:var(--muted);display:inline-block;margin-left:8px}
+.faq-group-toggle::after{content:"";display:block;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:4px;margin-top:-4px;flex-shrink:0}
+.faq-collection[open]>.faq-group-toggle::after{transform:rotate(225deg);margin-top:5px}
+.faq-group-toggle:hover{text-decoration:underline}
+.faq-group-toggle:focus-visible{outline:3px solid var(--uf-orange);outline-offset:3px;border-radius:2px}
+.faq-inner{padding:0 0 8px 15px}
+.faq-inner .faq-item:last-child{border-bottom:0}
+.faq-inner .faq-item summary{padding-block:12px}
+@media(max-width:600px){.join-index{gap:8px 15px}.join-index a{font-size:.85rem}.join-prose section{padding-block:28px}.join-prose section:first-child{padding-top:28px}.join-prose section>h2{gap:9px}.faq-inner{padding-left:10px}.faq-group-toggle small{display:block;margin:4px 0 0}}
