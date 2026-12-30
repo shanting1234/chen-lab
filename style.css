@@ -44,3 +44,23 @@
 .closing{max-width:1120px}
 .actions{gap:12px 16px}
 @media(max-width:700px){.expertise-list{grid-template-columns:1fr;gap:16px}.expertise-block{padding-top:24px}}
+
+
+/* V5.3: consistent data-resource hierarchy, readable status, and expertise pictograms. */
+.research-section>.research-subhead{font:650 1.09rem/1.4 system-ui,sans-serif;border-bottom:1px solid var(--line);padding-bottom:9px;margin:30px 0 13px;color:var(--ink)}
+.resource-list{margin:0 0 30px;padding-left:1.75rem;list-style:decimal}
+.resource-list>li{padding:0 0 15px 7px;margin:0 0 15px;border-bottom:1px solid var(--line);color:var(--muted)}
+.resource-list>li:last-child{border:0;padding-bottom:0;margin-bottom:0}
+.resource-list>li::marker{font-weight:750;color:var(--green);font-size:.91rem}
+.resource-title{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;color:var(--ink);line-height:1.45;font-size:1rem}
+.data-source{font-size:.73rem;font-weight:650;color:var(--muted)}
+.resource-list p{margin:5px 0;line-height:1.65;font-size:.94rem}
+.resource-meta{font-size:.85rem;line-height:1.65;margin-top:3px}
+.resource-meta strong{color:var(--ink);font-weight:650}
+.complete-status{color:var(--green);font-weight:700}
+.expertise-list{grid-template-columns:1fr;gap:0;margin-top:16px}
+.expertise-list>.expertise-category{display:grid;grid-template-columns:56px minmax(0,1fr);align-items:start;gap:17px;padding:20px 0;border-top:1px solid var(--line)}
+.expertise-icon{display:grid;place-items:center;width:56px;height:56px;background:#e2ebe1;color:#355c48;border-radius:8px}
+.expertise-category h3{margin:0 0 8px;color:var(--ink)}
+.expertise-category ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px;font-size:.94rem;line-height:1.6;color:var(--muted);margin:0;padding-left:19px}
+@media(max-width:700px){.expertise-category ul{grid-template-columns:1fr}.expertise-list>.expertise-category{grid-template-columns:48px minmax(0,1fr);gap:13px}.expertise-icon{width:48px;height:48px}.resource-list{padding-left:1.4rem}.resource-list>li{padding-left:4px}}
