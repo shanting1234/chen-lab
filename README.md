@@ -1,27 +1,19 @@
-# Chen Lab — GitHub Pages
-Version 1: independently hosted, static responsive academic website. All site content is in index.html; styling is in style.css; real photographs from the existing public UF Chen Lab website are in assets/.
+# Chen Lab website — Version 2.0 draft
 
-## Preview
-Open index.html from the extracted folder, or run python3 -m http.server 8000 in this folder and visit http://localhost:8000.
+Private review version; do not publish without PI approval.
 
-## Deploy on GitHub Pages
-1. Create a repository called chen-lab (public for the free GitHub plan).
-2. Upload the contents of this folder (not the outer folder) to the repository's main branch: index.html, style.css, assets/, .nojekyll, README.md.
-3. Open Settings > Pages > Build and deployment. Choose Deploy from a branch, main, / (root), then Save.
-4. The resulting address will normally be https://YOUR-USERNAME.github.io/chen-lab/. It may take several minutes to finish deployment.
-5. Future changes to the selected branch are deployed automatically. Review pull requests before merging.
+## Files
+- index.html — homepage, featured projects, research funding, methods, PI, people, news, recruitment
+- research.html — research themes and project details
+- publications.html — 51 peer-reviewed entries and one book chapter from the October 2026 CV; includes keyword search and year filter
+- style.css — responsive visual design
+- assets/ — existing approved-source UF photographs from version 1
 
-Official guide: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+## Before public launch
+Check official titles and publication metadata against publishers, verify award descriptions and acceptance status, and confirm the recruitment wording and roster. The original CV and grant review documents are deliberately excluded. Pending/unfunded grants, unpublished hypotheses, item-level measurement content, grant reviewer comments and internal administrative requirements are not on the website. SPARK is identified as approved for funding; no claim is made that funds have been disbursed. Funding years for the K01 are used rather than exact end-date because source records differ. Confirm photo permissions before public release. No content is published on GitHub Pages yet.
 
-## Editorial review before public launch
-- Confirm the proposed mission and three research themes, particularly how much about the emerging AI direction should be public.
-- Confirm current recruiting status directly with PI; this version intentionally links to the existing recruiting instructions without stating a conflicting status.
-- Verify the people roster, names, image permissions, and any student consent before reposting photos on a new hosting provider.
-- Confirm all project statuses. Complete publications list, CV, lab news, and undergraduate and alumni roster after obtaining approved materials. The existing official UF pages and Google Scholar are linked in the interim.
-- Original source: https://chenlab.psych.ufl.edu/ and faculty profile https://people.clas.ufl.edu/chenshanting/.
-- The hero, PI and member photographs are copied from the existing lab website for review. Do not distribute them publicly until permissions are confirmed.
-- Public papers linked by DOI: 10.1177/21677026251409754, 10.1016/j.ssmph.2025.101810.
-- No analytics, forms, credentials, unpublished data, grant proposals, or private documents are included.
+## Deploy after approval
+GitHub repository Settings > Pages > Deploy from a branch > main > / (root); a free plan generally requires a public repository. Review all content before making the repo public. Merge the approved version into main before deployment. See GitHub documentation: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
 ## Maintenance
-Edit index.html for news, people, projects, and publications. Add approved photos to assets/ and update image paths and alt text; edit CSS only for visual styling. All links use relative paths for GitHub Pages compatibility. The website does not depend on a backend, framework or paid build service.
+Update the HTML for new news, people, grants, and research projects. Update publications.html for new papers and its initial publication count. Keep paths relative for GitHub Pages. No backend or paid build system is required.
