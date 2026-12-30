@@ -1,9 +1,9 @@
-# Chen Lab — Version 3.0 (private review draft)
+# Chen Lab — Version 4.0 (private review draft)
 
-This version provides six independent pages with uniform navigation: Home, Research, Publications, Principal Investigator, People, and Join Us & Contact. Existing photographs from V1/V2 are retained in assets/. No old UF lab-page links remain. The official UF faculty profile, publications, and actual application/letter forms are intentional external destinations.
+This version provides five main navigation pages: Home, Research, Publications, People, and Join Us & Contact. The full PI biography is a linked subpage under People. Three original AI-generated conceptual illustrations are locally hosted, with a cohesive sage-green/ivory palette. Existing photographs from V1/V2 are retained in assets/. No old UF lab-page links remain. The official UF faculty profile, publications, and actual application/letter forms are intentional external destinations.
 
 ## Review before launch
-- Keep the repository private; do not deploy until the PI approves. Previous versions remain in main and version-2-draft.
+- Keep the repository private; do not deploy until the PI approves. Previous versions remain in main, version-2-draft, and version-3-draft.
 - Confirm current lab roster, photo permissions, research narratives, title and approval status of the SPARK award, and recruitment/application/letter instructions.
 - All 51 peer-reviewed CV entries were matched against Crossref DOI metadata and updated to registered titles, authors and publication years; the book chapter also has a verified DOI. Confirm the list is current before public launch. The supplied CV, award letter, reviewer feedback, pending grants and unfunded proposals are not included.
 - The website intentionally omits grant dollars, news chronology, unpublished experimental specifics, and grant-development strategies.
